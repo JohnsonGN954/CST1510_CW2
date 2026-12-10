@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Demo Video](https://TODO-paste-your-video-link)
+[Demo Video](https://youtu.be/JN4_vjp3fT4)
 
 <img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
 
