@@ -30,6 +30,7 @@ def make_table(data, records_key):
 
 def tidy_data(df):
     df = df.rename(columns=RENAME)
+    df = df.replace("", pd.NA)      # an empty text "" is not a missing value for dropna, so make it one
     df = df[KEEP]
     df = df.dropna(subset=MUST_HAVE)
     return df
